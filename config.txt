@@ -502,7 +502,7 @@ DISABLE_HIGH_POP_MC_MODE_AMOUNT 120
 ROUNDS_UNTIL_HARD_RESTART 2
 
 ## Enable automatic profiling - Byond 513.1506 and newer only.
-#AUTO_PROFILE
+AUTO_PROFILE
 
 ## Determines the interval between each saved profiler snapshot (in deciseconds).
 #PROFILER_INTERVAL 3000
